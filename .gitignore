@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Temporary per-month parts and logs; the combined parquet files are committed
+data/parts/
+data/*.log
