@@ -1,5 +1,9 @@
 # İstanbul Toplu Taşıma Analizi
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://istanbul-toplu-tasima-lquabkym3d8aekkfyq5nkq.streamlit.app/)
+
+**[Canlı demo](https://istanbul-toplu-tasima-lquabkym3d8aekkfyq5nkq.streamlit.app/)** · Uygulama bir süre kullanılmadıysa uyku modunda olabilir, açılması yarım dakika kadar sürebilir.
+
 Bu projede İBB'nin saatlik İstanbulkart verisiyle İstanbul'da toplu taşımanın nasıl kullanıldığını inceledim: hangi saatlerde ve hangi hatlarda yoğunlaştığını, kimlerin kullandığını, bayram ve seçim gibi özel günlerin ve hava durumunun yolculuğu nasıl etkilediğini.
 
 Ham veri ayda 15 milyonu aşkın satırdan oluşuyor. Veriyi DuckDB ile özetledim ve analizlerin tamamını SQL ile yazdım. Sonuçları interaktif bir Streamlit dashboard'unda topladım.
